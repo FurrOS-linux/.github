@@ -34,3 +34,4 @@ The `linux-furros` kernel is the [CachyOS](https://github.com/CachyOS/linux-cach
 - [Alex Skiddier](https://github.com/alexmoondev)
 - [kenshiwork](https://github.com/kenshiwork)
 - [bobrinaw](https://github.com/bobrinaw)
+- @webrust (telegram)
