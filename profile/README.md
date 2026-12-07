@@ -30,8 +30,8 @@ The `linux-furros` kernel is the [CachyOS](https://github.com/CachyOS/linux-cach
 - [**furros-repo**](https://github.com/FurrOS-linux/furros-repo) — pacman-репозиторий с пакетами FurrOS / pacman repository with FurrOS packages
 
 ### Мейнтейнеры / Maintainers 
-- [limforge](https://github.com/VFThMe)
 - [Alex Skiddier](https://github.com/alexmoondev)
 - [kenshiwork](https://github.com/kenshiwork)
 - [bobrinaw](https://github.com/bobrinaw)
+- [Dima](https://github.com/sviatoyemesilovo)
 - @webrust (telegram)
