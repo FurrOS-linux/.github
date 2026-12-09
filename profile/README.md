@@ -12,17 +12,13 @@ Arch-based Linux distribution: KDE and Hyprland, its own FurrBoot bootloader, a 
 
 </div>
 
-### ⏸ Сейчас на паузе
+### FurrOS 1.0 Beta 4.2
 
-Образ (ISO) временно убран из доступа: проверяем лицензии и исходники, доводим исправления и вернёмся с бетой 5. Уже установленная FurrOS работает как раньше, обновления приходят через `furros-update`.
+FurrOS использует штатное ядро Arch Linux. FurrBoot сохраняется на установках, где он уже используется.
 
-Ядро `linux-furros` — это ядро [CachyOS](https://github.com/CachyOS/linux-cachyos), пересобранное для FurrOS.
+FurrOS uses the stock Arch Linux kernel. Existing FurrBoot installations retain their boot menu.
 
-### ⏸ Paused for now
-
-The image (ISO) is temporarily unavailable: we are reviewing licenses and sources, finishing fixes, and will come back with beta 5. FurrOS that is already installed keeps working, updates still arrive through `furros-update`.
-
-The `linux-furros` kernel is the [CachyOS](https://github.com/CachyOS/linux-cachyos) kernel rebuilt for FurrOS.
+[ISO](https://furros.xyz/downloads/furros-1.0-beta.4.2-x86_64.iso) · [Что нового и как обновиться / Release notes and upgrade guide](https://github.com/FurrOS-linux/FurrOS/releases/tag/v1.0-beta.4.2)
 
 ### Репозитории / Repositories
 
@@ -38,3 +34,5 @@ The `linux-furros` kernel is the [CachyOS](https://github.com/CachyOS/linux-cach
 - [RubenPX](https://github.com/RubenPX)
 - [nukerash](https://github.com/nukerash)
 - @webrust (telegram)
+
+DMCA — [briancarter8653526@gmail.com](mailto:briancarter8653526@gmail.com) · [dmca@furros.ru](mailto:dmca@furros.ru)
