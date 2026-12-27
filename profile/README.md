@@ -12,13 +12,13 @@ Arch-based Linux distribution: KDE and Hyprland, its own FurrBoot bootloader, a 
 
 </div>
 
-### FurrOS 1.0 Beta 4.3
+### Актуальный выпуск / Latest release
 
 Live-среда FurrOS работает на Xfce. Доступны Lite и Offline образы и Windows-загрузчик.
 
 FurrOS Live uses Xfce. Lite and Offline images and a Windows downloader are available.
 
-[Windows (.exe)](https://furros.xyz/downloads/releases/v1.0-beta.4.3/FurrOS-Downloader-1.0-beta.4.3.exe) · [Lite ISO](https://furros.xyz/downloads/releases/v1.0-beta.4.3/furros-1.0-beta.4.3-x86_64.iso) · [Offline ISO](https://furros.xyz/downloads/releases/v1.0-beta.4.3/furros-offline-1.0-beta.4.3-x86_64.iso) · [Что нового и как обновиться / Release notes and upgrade guide](https://github.com/FurrOS-linux/FurrOS/releases/tag/v1.0-beta.4.3)
+[Скачать актуальный FurrOS (Windows, Lite и Offline ISO) / Download latest FurrOS](https://github.com/FurrOS-linux/FurrOS/releases/latest) · [Что нового и как обновиться / Release notes and upgrade guide](https://github.com/FurrOS-linux/FurrOS/releases/latest)
 
 ### Репозитории / Repositories
 
